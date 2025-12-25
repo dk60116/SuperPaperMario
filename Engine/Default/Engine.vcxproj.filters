@@ -1,0 +1,450 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="99. Default">
+      <UniqueIdentifier>{1efc7c28-340a-448b-a226-5ca84ab45ba0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="98. Defines">
+      <UniqueIdentifier>{c24e5245-0faf-4f96-9d3d-b50325ab3f37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97. Base">
+      <UniqueIdentifier>{06e447fd-87d6-4a74-98f2-d6cd58ab6bab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="00. System">
+      <UniqueIdentifier>{4e559327-cacc-4742-b660-7fe82c4dbbf6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="00. System\00. GraphicDevice">
+      <UniqueIdentifier>{1dc65807-9468-406b-9a4a-37c4e439c071}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="00. System\01. Input">
+      <UniqueIdentifier>{66a41133-66e7-418f-a09e-9b2f704c3755}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="00. System\02. Sound">
+      <UniqueIdentifier>{b7805308-45ab-45ac-9576-fafbfd90684f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility">
+      <UniqueIdentifier>{3d68d1f9-7d9e-4f1e-b515-69045efa90e0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\00. GameInstance">
+      <UniqueIdentifier>{df6f275e-cc34-4f2e-aaff-5fcce871f9a5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\01. Level">
+      <UniqueIdentifier>{1d38637f-a90d-4374-ab98-1e435e825250}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\01. Level\Manager">
+      <UniqueIdentifier>{107b6468-1b34-4403-bbe7-7e8797f647a5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\02. Prototype">
+      <UniqueIdentifier>{f5482e6b-9713-4e6d-9b6d-68b1074ed889}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\03. GameObject">
+      <UniqueIdentifier>{77bf9795-2502-4944-94ef-d4112d8fcf71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\02. Prototype\Manager">
+      <UniqueIdentifier>{4cdaf7b1-b1e6-4888-b11b-697afadcee8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\04. Renderer">
+      <UniqueIdentifier>{86bb1a77-1668-46ba-a859-4d8c04dc1da1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\05. Component">
+      <UniqueIdentifier>{9b771b92-81a4-4fdd-aa42-38fe443b8cb0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\05. Component\00. CVIBuffer">
+      <UniqueIdentifier>{3baaeacc-2981-4248-b26d-423fa3dd3fbf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\05. Component\00. CVIBuffer\Rect">
+      <UniqueIdentifier>{4be22dcc-c0b5-4b96-8122-7a69366cb6b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\03. GameObject\Manager">
+      <UniqueIdentifier>{f9eb93e1-82bd-479e-8d88-e20645145f4b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\03. GameObject\Manager\Layers">
+      <UniqueIdentifier>{5bf9078d-46ea-4753-b04a-668025184940}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\05. Component\01. Transform">
+      <UniqueIdentifier>{7408e8de-2017-431d-aea6-2b40582850b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="00. System\03. Timers">
+      <UniqueIdentifier>{065f1d80-2ab3-4ba7-ae8b-e90231e5e21e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="00. System\03. Timers\Manager">
+      <UniqueIdentifier>{16d1b493-fc94-437d-abb3-d9e1058dbcec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\05. Component\00. CVIBuffer\Terrain">
+      <UniqueIdentifier>{83548f0c-70f6-459b-82c9-0215415fa1f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\05. Component\02. Texture">
+      <UniqueIdentifier>{f522cc90-55ab-4774-9a45-282e245d7eaa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\05. Component\00. CVIBuffer\Cube">
+      <UniqueIdentifier>{78a59ff1-3300-4fe6-9b07-d5bfa6629ddb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\03. GameObject\UI">
+      <UniqueIdentifier>{718e256f-eb10-4219-bc87-3fd79a4cc374}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="00. System\04. Console">
+      <UniqueIdentifier>{4e00c6fe-d61c-4aab-b236-4dfbeaf97430}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\05. Component\04. Physics">
+      <UniqueIdentifier>{34e0914c-290b-4cf3-9548-4486ba55375d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\06. Picking">
+      <UniqueIdentifier>{5c3ff351-2711-4f66-9643-3054cdd1b7ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. PhysX">
+      <UniqueIdentifier>{6579328a-48dd-4a39-bc84-d0905e0428ad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. PhysX\CallBack">
+      <UniqueIdentifier>{6a96fd33-770b-43b6-b311-ee5971ec9f3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\03. GameObject\Trigger">
+      <UniqueIdentifier>{9fc33544-e83c-43e0-8d48-5dc9701c8176}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\03. GameObject\Blend">
+      <UniqueIdentifier>{9292bed7-f7db-451a-bf6c-68a05360f78a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\03. GameObject\Item">
+      <UniqueIdentifier>{1aae2b96-6ccb-4219-a5d0-54985e3cf40a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\08.EventBus">
+      <UniqueIdentifier>{fc934fbb-310a-434f-8eb6-aba769665174}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\07.ScreenToTexture">
+      <UniqueIdentifier>{286e6454-cc51-4030-b59e-f502de6a19b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\03. GameObject\Effect">
+      <UniqueIdentifier>{0a3225b6-ff7e-44d9-925a-78036b262952}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\05. Component\03. Collider">
+      <UniqueIdentifier>{b4e65477-f8b2-4eb0-8e2c-d95c2a72939f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\05. Component\05. Shader">
+      <UniqueIdentifier>{b7aa7048-8e1e-46c0-b0c9-b098f2275856}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\05. Component\00. CVIBuffer\Grid">
+      <UniqueIdentifier>{d4048ed2-c215-4cb5-8308-60e77aa0067b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\05. Component\00. CVIBuffer\ColorRect">
+      <UniqueIdentifier>{8ea02a8a-5385-4697-b7db-e14a5ed72427}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Utility\05. Component\00. CVIBuffer\Fade">
+      <UniqueIdentifier>{23c739df-81ad-48f1-b775-89bc1e20b849}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\Public\Engine_Defines.h">
+      <Filter>98. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Engine_Enum.h">
+      <Filter>98. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Engine_Function.h">
+      <Filter>98. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Engine_Macro.h">
+      <Filter>98. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Engine_Struct.h">
+      <Filter>98. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Engine_Typedef.h">
+      <Filter>98. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Base.h">
+      <Filter>97. Base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Graphic_Device.h">
+      <Filter>00. System\00. GraphicDevice</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\GameInstance.h">
+      <Filter>01. Utility\00. GameInstance</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level.h">
+      <Filter>01. Utility\01. Level</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Manager.h">
+      <Filter>01. Utility\01. Level\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Prototype_Manager.h">
+      <Filter>01. Utility\02. Prototype\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\GameObject.h">
+      <Filter>01. Utility\03. GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Layer.h">
+      <Filter>01. Utility\03. GameObject\Manager\Layers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Renderer.h">
+      <Filter>01. Utility\04. Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\VIBuffer.h">
+      <Filter>01. Utility\05. Component\00. CVIBuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\VIBuffer_Rect.h">
+      <Filter>01. Utility\05. Component\00. CVIBuffer\Rect</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Object_Manager.h">
+      <Filter>01. Utility\03. GameObject\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Transform.h">
+      <Filter>01. Utility\05. Component\01. Transform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Timer.h">
+      <Filter>00. System\03. Timers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Timer_Manager.h">
+      <Filter>00. System\03. Timers\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\VIBuffer_Terrain.h">
+      <Filter>01. Utility\05. Component\00. CVIBuffer\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Texture.h">
+      <Filter>01. Utility\05. Component\02. Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\InputManager.h">
+      <Filter>00. System\01. Input</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\VIBuffer_Cube.h">
+      <Filter>01. Utility\05. Component\00. CVIBuffer\Cube</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\UIObject.h">
+      <Filter>01. Utility\03. GameObject\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\SoundMgr.h">
+      <Filter>00. System\02. Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Console.h">
+      <Filter>00. System\04. Console</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Component.h">
+      <Filter>01. Utility\05. Component</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Physics.h">
+      <Filter>01. Utility\05. Component\04. Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\pch.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\PhysX_Manager.h">
+      <Filter>02. PhysX</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\EventCallBack.h">
+      <Filter>02. PhysX\CallBack</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\HitReport.h">
+      <Filter>02. PhysX\CallBack</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\BlendObject.h">
+      <Filter>01. Utility\03. GameObject\Blend</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Trigger.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\SimulationEventCallback.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Picking.h">
+      <Filter>01. Utility\06. Picking</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\EventBus.h">
+      <Filter>01. Utility\08.EventBus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\ScreenToTexture.h">
+      <Filter>01. Utility\07.ScreenToTexture</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\ItemObject.h">
+      <Filter>01. Utility\03. GameObject\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\EffectObject.h">
+      <Filter>01. Utility\03. GameObject\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Effect_Manager.h">
+      <Filter>01. Utility\03. GameObject\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Trigger.h">
+      <Filter>02. PhysX</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\SimulationEventCallback.h">
+      <Filter>02. PhysX\CallBack</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\CollisionUtils.h">
+      <Filter>01. Utility\05. Component\03. Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\BoxCollider.h">
+      <Filter>01. Utility\05. Component\03. Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Collider.h">
+      <Filter>01. Utility\05. Component\03. Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Collider_Manager.h">
+      <Filter>01. Utility\05. Component\03. Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Shader.h">
+      <Filter>01. Utility\05. Component\05. Shader</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\VIBuffer_Grid.h">
+      <Filter>01. Utility\05. Component\00. CVIBuffer\Grid</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\VIBuffer_ColorRect.h">
+      <Filter>01. Utility\05. Component\00. CVIBuffer\ColorRect</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\VIBuffer_Fade.h">
+      <Filter>01. Utility\05. Component\00. CVIBuffer\Fade</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\Private\Base.cpp">
+      <Filter>97. Base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Graphic_Device.cpp">
+      <Filter>00. System\00. GraphicDevice</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\GameInstance.cpp">
+      <Filter>01. Utility\00. GameInstance</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level.cpp">
+      <Filter>01. Utility\01. Level</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Manager.cpp">
+      <Filter>01. Utility\01. Level\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Prototype_Manager.cpp">
+      <Filter>01. Utility\02. Prototype\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\GameObject.cpp">
+      <Filter>01. Utility\03. GameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Layer.cpp">
+      <Filter>01. Utility\03. GameObject\Manager\Layers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Renderer.cpp">
+      <Filter>01. Utility\04. Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\VIBuffer.cpp">
+      <Filter>01. Utility\05. Component\00. CVIBuffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\VIBuffer_Rect.cpp">
+      <Filter>01. Utility\05. Component\00. CVIBuffer\Rect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Object_Manager.cpp">
+      <Filter>01. Utility\03. GameObject\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Transform.cpp">
+      <Filter>01. Utility\05. Component\01. Transform</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Timer.cpp">
+      <Filter>00. System\03. Timers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Timer_Manager.cpp">
+      <Filter>00. System\03. Timers\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\VIBuffer_Terrain.cpp">
+      <Filter>01. Utility\05. Component\00. CVIBuffer\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Texture.cpp">
+      <Filter>01. Utility\05. Component\02. Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\InputManager.cpp">
+      <Filter>00. System\01. Input</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\VIBuffer_Cube.cpp">
+      <Filter>01. Utility\05. Component\00. CVIBuffer\Cube</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\UIObject.cpp">
+      <Filter>01. Utility\03. GameObject\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\SoundMgr.cpp">
+      <Filter>00. System\02. Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Console.cpp">
+      <Filter>00. System\04. Console</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Component.cpp">
+      <Filter>01. Utility\05. Component</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Physics.cpp">
+      <Filter>01. Utility\05. Component\04. Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\pch.cpp">
+      <Filter>99. Default</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\PhysX_Manager.cpp">
+      <Filter>02. PhysX</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\EventCallBack.cpp">
+      <Filter>02. PhysX\CallBack</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\HitReport.cpp">
+      <Filter>02. PhysX\CallBack</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\BlendObject.cpp">
+      <Filter>01. Utility\03. GameObject\Blend</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Trigger.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\SimulationEventCallback.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Picking.cpp">
+      <Filter>01. Utility\06. Picking</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\EventBus.cpp">
+      <Filter>01. Utility\08.EventBus</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\ScreenToTexture.cpp">
+      <Filter>01. Utility\07.ScreenToTexture</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\ItemObject.cpp">
+      <Filter>01. Utility\03. GameObject\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\EffectObject.cpp">
+      <Filter>01. Utility\03. GameObject\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Effect_Manager.cpp">
+      <Filter>01. Utility\03. GameObject\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Trigger.cpp">
+      <Filter>02. PhysX</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\SimulationEventCallback.cpp">
+      <Filter>02. PhysX\CallBack</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\CollisionUtils.cpp">
+      <Filter>01. Utility\05. Component\03. Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\BoxCollider.cpp">
+      <Filter>01. Utility\05. Component\03. Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Collider.cpp">
+      <Filter>01. Utility\05. Component\03. Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Collider_Manager.cpp">
+      <Filter>01. Utility\05. Component\03. Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Shader.cpp">
+      <Filter>01. Utility\05. Component\05. Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\VIBuffer_Grid.cpp">
+      <Filter>01. Utility\05. Component\00. CVIBuffer\Grid</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Public\VIBuffer_ColorRect.cpp">
+      <Filter>01. Utility\05. Component\00. CVIBuffer\ColorRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\VIBuffer_Fade.cpp">
+      <Filter>01. Utility\05. Component\00. CVIBuffer\Fade</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

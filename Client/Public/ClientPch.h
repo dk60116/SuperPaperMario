@@ -1,0 +1,100 @@
+﻿#pragma once
+#include "pch.h"
+#define IMGUI_DEFINE_MATH_OPERATORS
+#include "Client_Defines.h"
+#include "Imgui_Define.h"
+#include "Imgui_Manager.h"
+#include "ImGuiFileDialog.h"
+#include "ImGuiFileDialogConfig.h"
+
+#include "Loader_GamePlay.h"
+#include "Loader_MapEdit.h"
+#include "Loader_ObjectEdit.h"
+#include "Loader_Monster.h"
+#include "Loader_Main.h"
+#include "Loader_Main2.h"
+#include "Loader_Main3.h"
+#include "Loader.h"
+#include "Level_Loading.h"
+
+#include "Level_Logo.h"
+#include "Level_GamePlay.h"
+#include "Level_MapEdit.h"
+#include "Level_Monster.h"
+#include "Level_ObjectEdit.h"
+#include "Level_Main.h"
+#include "Level_Main2.h"
+#include "Level_Main3.h"
+
+#include "Layer.h"
+#include "Tile_Loader.h"
+#include "Static_Tile.h"
+#include "BaseCube.h"
+#include "Static_Cube.h"
+#include "Dest_Cube.h"
+#include "Collider_Cube.h"
+
+#pragma region COMPONENT
+#include "Transform.h"
+#include "Physics.h"
+#include "Texture.h"
+#pragma endregion
+
+#include"Animation.h"
+
+#pragma region OBJECT
+#include "BackGround.h"
+#include "Terrain.h"
+#include "PlayerUIGroup.h"
+#include "PlayerScoreUI.h"
+#include "FadeInOutUI.h"
+#include "Camera.h"
+#include "CameraParent.h"
+#include "Module.h"
+#include "ModularCreature.h"
+#include "Mario.h"
+#include "Mushroom.h"
+#include "Sky.h"
+#include "JumpPlatform.h"
+#include "ScreenToTexture.h"
+#include "Background_Parallax.h"
+#include "QuestionBlock.h"
+#include "NormalBlock.h"
+#include "Door.h"
+#include "Cleft.h"
+#include "Goomba.h"
+#include "Koopa.h"
+#include "KoopaShell.h"
+#include "ElevatorGroup.h"
+#include "Coin.h"
+#include "BrokenBlock.h"
+#include "BlockBrokenEffect.h"
+#include "LogoUi.h"
+#include "LogoUi_Group.h"
+#include "Skill_Ui.h"
+#include "Skill_Bar_Ui.h"
+#include "Skill_Group.h"
+#include "OChunk.h"
+#include"MonsterSpawner.h"
+
+#pragma endregion
+#pragma region EFFECT
+#include"Effect_Star.h"
+#include"Effect_Monster_Dead.h"
+#include "Effect_Damage_Player.h"
+#include "Effect_Damage_Monster.h"
+#include "Effect_Point.h"
+#include"Effect_flushing.h"
+#pragma endregion
+
+#pragma region SHADER
+#include"Shader_Point.h"
+#include"Shader_Wave.h"
+#include "TitleShader.h"
+#pragma endregion
+#include "EventBusType.h"
+#include "ClientInstance.h"
+#include "ClientData.h"
+#include "TitleShader.h"
+#include "Title_StartUI.h"
+

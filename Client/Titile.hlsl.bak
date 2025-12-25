@@ -1,0 +1,93 @@
+float g_fTimeAcc;
+matrix g_WorldMatrix, g_ViewMatrix, g_ProjMatrix;
+float g_fTimeDelta;
+
+//텍스쳐는 디바이스에서 자동 설정
+texture g_DiffuseTexture;
+
+sampler DiffuseSampler = sampler_state
+{
+    Texture = (g_DiffuseTexture);
+    MinFilter = LINEAR;
+    MagFilter = LINEAR;
+    MipFilter = LINEAR;
+};
+
+struct VS_IN
+{
+    float4 vPosition : POSITION;
+    float2 vTexcoord : TEXCOORD0;
+};
+
+struct VS_OUT
+{
+    float4 vPosition : POSITION;
+    float2 vTexcoord : TEXCOORD0;
+};
+
+VS_OUT VS_MAIN(VS_IN In)
+{
+    VS_OUT Out;
+
+    // 1. 처음 로컬 정점 받아오기.
+    float4 LocalPos = In.vPosition;
+
+    // 2. 로컬 정점에 가지고 있는 WorldMatrix 곱해주기.
+    float4 vPosition = mul(LocalPos, g_WorldMatrix);
+    vPosition = mul(vPosition, g_ViewMatrix);
+    vPosition = mul(vPosition, g_ProjMatrix);
+    
+    Out.vPosition = vPosition;
+    Out.vTexcoord = In.vTexcoord;
+    
+    return Out;
+}
+
+struct PS_IN
+{
+    float4 vPosition : POSITION;
+    float2 vTexcoord : TEXCOORD0;
+};
+
+struct PS_OUT
+{
+    float4 vColor : COLOR0;
+};
+
+
+/* PS : PixelShader */ 
+/* 픽셀의 색 결정 */
+PS_OUT PS_MAIN(PS_IN In)
+{
+    PS_OUT Out;
+    
+    Out.vColor = tex2D(DiffuseSampler, In.vTexcoord);
+
+    if (Out.vColor.a < 0.1)
+        discard;
+        
+    return Out;
+}
+
+
+
+technique DefaultTechnique
+{
+    pass DefaultPass
+    {
+        VertexShader = compile vs_3_0 VS_MAIN();
+        PixelShader = compile ps_3_0 PS_MAIN();
+    }
+
+    //pass DefaultPass1
+    //{
+    //    VertexShader = compile vs_3_0 VS_MAIN();
+    //    PixelShader = compile ps_3_0 PS_MAIN();
+    //}
+
+    //pass DefaultPass2
+    //{
+    //    VertexShader = compile vs_3_0 VS_MAIN();
+    //    PixelShader = compile ps_3_0 PS_MAIN();
+    //}
+}

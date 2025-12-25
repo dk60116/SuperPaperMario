@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{29009294-a8df-4a94-b0cd-072eaa1633bd}</ProjectGuid>
+    <RootNamespace>Client</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>..\Bin\</OutDir>
+    <IncludePath>$(DXSDK_DIR)include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(DXSDK_DIR)Lib\x64;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>..\Bin\</OutDir>
+    <IncludePath>$(DXSDK_DIR)include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(DXSDK_DIR)Lib\x64;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>$(CoreLibraryDependencies);%(AdditionalDependencies);ImGuiCore.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>;$(SolutionDir)Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>$(CoreLibraryDependencies);%(AdditionalDependencies);ImGuiCore.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>;$(SolutionDir)Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>../Public/;../../PhysX/include/;../../EngineSDK/Inc/;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>ClientPch.h</PrecompiledHeaderFile>
+      <ForcedIncludeFiles>ClientPch.h</ForcedIncludeFiles>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>fmod_vc.lib;Engine.lib;d3dx9.lib;%(AdditionalDependencies);ImGuiCore.lib;PhysX_64.lib;PhysXCommon_64.lib;PhysXFoundation_64.lib;PhysXExtensions_static_64.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>../../EngineSDK/Lib/;$(SolutionDir)Lib;../../PhysX\debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/ignore:4099</AdditionalOptions>
+    </Link>
+    <FxCompile>
+      <ShaderModel>2.0</ShaderModel>
+      <EntryPointName>VS_MAIN</EntryPointName>
+    </FxCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>../Public/;../../EngineSDK/Inc/;../../PhysX/include/;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>ClientPch.h</PrecompiledHeaderFile>
+      <ForcedIncludeFiles>ClientPch.h</ForcedIncludeFiles>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>fmod_vc.lib;Engine.lib;d3dx9.lib;ImGuiCore.lib;PhysX_64.lib;PhysXCommon_64.lib;PhysXFoundation_64.lib;PhysXExtensions_static_64.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>../../EngineSDK/Lib/;$(SolutionDir)Lib;../../PhysX\release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/ignore:4099</AdditionalOptions>
+    </Link>
+    <FxCompile>
+      <ShaderModel>2.0</ShaderModel>
+      <EntryPointName>VS_MAIN</EntryPointName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\Public\Animator2D.h" />
+    <ClInclude Include="..\Public\BackGround.h" />
+    <ClInclude Include="..\Public\Background_Parallax.h" />
+    <ClInclude Include="..\Public\BlackDoor.h" />
+    <ClInclude Include="..\Public\BlockBrokenEffect.h" />
+    <ClInclude Include="..\Public\BrokenBlock.h" />
+    <ClInclude Include="..\Public\Camera.h" />
+    <ClInclude Include="..\Public\Animation.h" />
+    <ClInclude Include="..\Public\CameraParent.h" />
+    <ClInclude Include="..\Public\Cleft.h" />
+    <ClInclude Include="..\Public\ClientData.h" />
+    <ClInclude Include="..\Public\ClientInstance.h" />
+    <ClInclude Include="..\Public\ClientPch.h" />
+    <ClInclude Include="..\Public\Client_Defines.h" />
+    <ClInclude Include="..\Public\Coin.h" />
+    <ClInclude Include="..\Public\Collider_Cube.h" />
+    <ClInclude Include="..\Public\BaseCube.h" />
+    <ClInclude Include="..\Public\Dest_Cube.h" />
+    <ClInclude Include="..\Public\Door.h" />
+    <ClInclude Include="..\Public\Effect_Damage_Monster.h" />
+    <ClInclude Include="..\Public\Effect_Damage_Player.h" />
+    <ClInclude Include="..\Public\Effect_flushing.h" />
+    <ClInclude Include="..\Public\Effect_Monster_Dead.h" />
+    <ClInclude Include="..\Public\Effect_Point.h" />
+    <ClInclude Include="..\Public\Effect_Star.h" />
+    <ClInclude Include="..\Public\Elevator.h" />
+    <ClInclude Include="..\Public\ElevatorGroup.h" />
+    <ClInclude Include="..\Public\ElevatorSpot.h" />
+    <ClInclude Include="..\Public\EndUi.h" />
+    <ClInclude Include="..\Public\EngUi_Group.h" />
+    <ClInclude Include="..\Public\EventBusType.h" />
+    <ClInclude Include="..\Public\FadeInOutUI.h" />
+    <ClInclude Include="..\Public\Goomba.h" />
+    <ClInclude Include="..\Public\JumpPlatform.h" />
+    <ClInclude Include="..\Public\Koopa.h" />
+    <ClInclude Include="..\Public\KoopaShell.h" />
+    <ClInclude Include="..\Public\LeftDoor.h" />
+    <ClInclude Include="..\Public\Level_Main.h" />
+    <ClInclude Include="..\Public\Level_Main2.h" />
+    <ClInclude Include="..\Public\Level_Main3.h" />
+    <ClInclude Include="..\Public\Level_ObjectEdit.h" />
+    <ClInclude Include="..\Public\Loader_GamePlay.h" />
+    <ClInclude Include="..\Public\Loader_Main.h" />
+    <ClInclude Include="..\Public\Loader_Main2.h" />
+    <ClInclude Include="..\Public\Loader_Main3.h" />
+    <ClInclude Include="..\Public\Loader_MapEdit.h" />
+    <ClInclude Include="..\Public\Loader_Monster.h" />
+    <ClInclude Include="..\Public\Loader_ObjectEdit.h" />
+    <ClInclude Include="..\Public\LogoUi.h" />
+    <ClInclude Include="..\Public\LogoUi_Group.h" />
+    <ClInclude Include="..\Public\Map_Tool.h" />
+    <ClInclude Include="..\Public\Monster.h" />
+    <ClInclude Include="..\Public\MonsterSpawner.h" />
+    <ClInclude Include="..\Public\Mushroom.h" />
+    <ClInclude Include="..\Public\NormalBlock.h" />
+    <ClInclude Include="..\Public\OChunk.h" />
+    <ClInclude Include="..\Public\PlayerCoinFont.h" />
+    <ClInclude Include="..\Public\PlayerCoinUI.h" />
+    <ClInclude Include="..\Public\PlayerHpFont.h" />
+    <ClInclude Include="..\Public\PlayerHPUI.h" />
+    <ClInclude Include="..\Public\PlayerScoreFont.h" />
+    <ClInclude Include="..\Public\PlayerScoreUI.h" />
+    <ClInclude Include="..\Public\ModularCreature.h" />
+    <ClInclude Include="..\Public\Module.h" />
+    <ClInclude Include="..\Public\PlayerUIGroup.h" />
+    <ClInclude Include="..\Public\Shader_Point.h" />
+    <ClInclude Include="..\Public\QuestionBlock.h" />
+    <ClInclude Include="..\Public\Client_Struct.h" />
+    <ClInclude Include="..\Public\imconfig.h" />
+    <ClInclude Include="..\Public\imgui.h" />
+    <ClInclude Include="..\Public\ImGuiFileDialog.h" />
+    <ClInclude Include="..\Public\ImGuiFileDialogConfig.h" />
+    <ClInclude Include="..\Public\imgui_impl_dx9.h" />
+    <ClInclude Include="..\Public\imgui_impl_win32.h" />
+    <ClInclude Include="..\Public\imgui_internal.h" />
+    <ClInclude Include="..\Public\Imgui_Manager.h" />
+    <ClInclude Include="..\Public\imstb_rectpack.h" />
+    <ClInclude Include="..\Public\imstb_textedit.h" />
+    <ClInclude Include="..\Public\imstb_truetype.h" />
+    <ClInclude Include="..\Public\Level_GamePlay.h" />
+    <ClInclude Include="..\Public\Level_MapEdit.h" />
+    <ClInclude Include="..\Public\Level_Monster.h" />
+    <ClInclude Include="..\Public\MainApp.h" />
+    <ClInclude Include="..\Public\Level_Loading.h" />
+    <ClInclude Include="..\Public\Level_Logo.h" />
+    <ClInclude Include="..\Public\Loader.h" />
+    <ClInclude Include="..\Public\Mario.h" />
+    <ClInclude Include="..\Public\RightDoor.h" />
+    <ClInclude Include="..\Public\Shader_Wave.h" />
+    <ClInclude Include="..\Public\Skill_Bar_Ui.h" />
+    <ClInclude Include="..\Public\Skill_Group.h" />
+    <ClInclude Include="..\Public\Skill_Ui.h" />
+    <ClInclude Include="..\Public\Sky.h" />
+    <ClInclude Include="..\Public\Static_Cube.h" />
+    <ClInclude Include="..\Public\Terrain.h" />
+    <ClInclude Include="..\Public\Static_Tile.h" />
+    <ClInclude Include="..\Public\Tile_Loader.h" />
+    <ClInclude Include="..\Public\TitleShader.h" />
+    <ClInclude Include="..\Public\Title_StartUI.h" />
+    <ClInclude Include="Client.h" />
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="Imgui_Define.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="targetver.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\Private\Animator2D.cpp" />
+    <ClCompile Include="..\Private\BackGround.cpp" />
+    <ClCompile Include="..\Private\Background_Parallax.cpp" />
+    <ClCompile Include="..\Private\BlackDoor.cpp" />
+    <ClCompile Include="..\Private\BlockBrokenEffect.cpp" />
+    <ClCompile Include="..\Private\BrokenBlock.cpp" />
+    <ClCompile Include="..\Private\Camera.cpp" />
+    <ClCompile Include="..\Private\Animation.cpp" />
+    <ClCompile Include="..\Private\CameraParent.cpp" />
+    <ClCompile Include="..\Private\Cleft.cpp" />
+    <ClCompile Include="..\Private\ClientData.cpp" />
+    <ClCompile Include="..\Private\ClientInstance.cpp" />
+    <ClCompile Include="..\Private\ClientPch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\Private\Effect_Damage_Monster.cpp" />
+    <ClCompile Include="..\Private\Effect_flushing.cpp" />
+    <ClCompile Include="..\Private\Effect_Point.cpp" />
+    <ClCompile Include="..\Private\EndUi.cpp" />
+    <ClCompile Include="..\Private\EngUi_Group.cpp" />
+    <ClCompile Include="..\Private\Level_Main2.cpp" />
+    <ClCompile Include="..\Private\Level_Main3.cpp" />
+    <ClCompile Include="..\Private\Loader_Main2.cpp" />
+    <ClCompile Include="..\Private\Loader_Main3.cpp" />
+    <ClCompile Include="..\Private\OChunk.cpp" />
+    <ClCompile Include="..\Private\Coin.cpp" />
+    <ClCompile Include="..\Private\Collider_Cube.cpp" />
+    <ClCompile Include="..\Private\BaseCube.cpp" />
+    <ClCompile Include="..\Private\Dest_Cube.cpp" />
+    <ClCompile Include="..\Private\Door.cpp" />
+    <ClCompile Include="..\Private\Effect_Damage_Player.cpp" />
+    <ClCompile Include="..\Private\Effect_Monster_Dead.cpp" />
+    <ClCompile Include="..\Private\Effect_Star.cpp" />
+    <ClCompile Include="..\Private\Elevator.cpp" />
+    <ClCompile Include="..\Private\ElevatorGroup.cpp" />
+    <ClCompile Include="..\Private\ElevatorSpot.cpp" />
+    <ClCompile Include="..\Private\FadeInOutUI.cpp" />
+    <ClCompile Include="..\Private\Goomba.cpp" />
+    <ClCompile Include="..\Private\JumpPlatform.cpp" />
+    <ClCompile Include="..\Private\Koopa.cpp" />
+    <ClCompile Include="..\Private\KoopaShell.cpp" />
+    <ClCompile Include="..\Private\LeftDoor.cpp" />
+    <ClCompile Include="..\Private\Level_Main.cpp" />
+    <ClCompile Include="..\Private\Level_ObjectEdit.cpp" />
+    <ClCompile Include="..\Private\Loader_GamePlay.cpp" />
+    <ClCompile Include="..\Private\Loader_Main.cpp" />
+    <ClCompile Include="..\Private\Loader_MapEdit.cpp" />
+    <ClCompile Include="..\Private\Loader_Monster.cpp" />
+    <ClCompile Include="..\Private\Loader_ObjectEdit.cpp" />
+    <ClCompile Include="..\Private\LogoUi.cpp" />
+    <ClCompile Include="..\Private\LogoUi_Group.cpp" />
+    <ClCompile Include="..\Private\Map_Tool.cpp" />
+    <ClCompile Include="..\Private\Monster.cpp" />
+    <ClCompile Include="..\Private\MonsterSpawner.cpp" />
+    <ClCompile Include="..\Private\Mushroom.cpp" />
+    <ClCompile Include="..\Private\NormalBlock.cpp" />
+    <ClCompile Include="..\Private\PlayerCoinFont.cpp" />
+    <ClCompile Include="..\Private\PlayerCoinUI.cpp" />
+    <ClCompile Include="..\Private\PlayerHpFont.cpp" />
+    <ClCompile Include="..\Private\PlayerHPUI.cpp" />
+    <ClCompile Include="..\Private\PlayerScoreFont.cpp" />
+    <ClCompile Include="..\Private\PlayerScoreUI.cpp" />
+    <ClCompile Include="..\Private\ModularCreature.cpp" />
+    <ClCompile Include="..\Private\Module.cpp" />
+    <ClCompile Include="..\Private\PlayerUIGroup.cpp" />
+    <ClCompile Include="..\Private\Shader_Point.cpp" />
+    <ClCompile Include="..\Private\QuestionBlock.cpp" />
+    <ClCompile Include="..\Private\ImGuiFileDialog.cpp" />
+    <ClCompile Include="..\Private\Imgui_Manager.cpp" />
+    <ClCompile Include="..\Private\Level_GamePlay.cpp" />
+    <ClCompile Include="..\Private\Level_MapEdit.cpp" />
+    <ClCompile Include="..\Private\Level_Monster.cpp" />
+    <ClCompile Include="..\Private\MainApp.cpp" />
+    <ClCompile Include="..\Private\Level_Loading.cpp" />
+    <ClCompile Include="..\Private\Level_Logo.cpp" />
+    <ClCompile Include="..\Private\Loader.cpp" />
+    <ClCompile Include="..\Private\Mario.cpp" />
+    <ClCompile Include="..\Private\RightDoor.cpp" />
+    <ClCompile Include="..\Private\Shader_Wave.cpp" />
+    <ClCompile Include="..\Private\Skill_Bar_Ui.cpp" />
+    <ClCompile Include="..\Private\Skill_Group.cpp" />
+    <ClCompile Include="..\Private\Skill_Ui.cpp" />
+    <ClCompile Include="..\Private\Sky.cpp" />
+    <ClCompile Include="..\Private\Static_Cube.cpp" />
+    <ClCompile Include="..\Private\Static_Tile.cpp" />
+    <ClCompile Include="..\Private\Terrain.cpp" />
+    <ClCompile Include="..\Private\Tile_Loader.cpp" />
+    <ClCompile Include="..\Private\TitleShader.cpp" />
+    <ClCompile Include="..\Private\Title_StartUI.cpp" />
+    <ClCompile Include="Client.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Client.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Client.ico" />
+    <Image Include="small.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="..\Resources\Shader\PointShader.hlsl" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="..\Resources\Shader\Title.hlsl" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

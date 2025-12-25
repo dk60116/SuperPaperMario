@@ -1,0 +1,823 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="99. Default">
+      <UniqueIdentifier>{e035b803-5707-4d90-8128-3835f3335854}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="98. Defines">
+      <UniqueIdentifier>{8c70be55-372e-417e-ad04-9881f6bea7b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="00. MainApp">
+      <UniqueIdentifier>{d6577e08-591e-4df6-9c1f-3668b6349710}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Levels">
+      <UniqueIdentifier>{508533ce-ade8-405d-86ac-1291f57d594c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Levels\00. Loading">
+      <UniqueIdentifier>{443e0e38-05d7-49a9-b253-4c826b0e3cc4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Levels\01. Logo">
+      <UniqueIdentifier>{63ca0cf2-7117-4384-a878-dc86fb52b1f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Levels\02. GamePlay">
+      <UniqueIdentifier>{26ebd4e5-6faf-4009-bbb1-7275e6f4397c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Levels\00. Loading\Loader">
+      <UniqueIdentifier>{38871766-3e8f-4d30-bef0-dd016ed17857}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="02. GameObject">
+      <UniqueIdentifier>{35df3390-1762-4473-98eb-8cfc346bd7b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\BackGround">
+      <UniqueIdentifier>{25a7f283-0fa1-434d-af55-b111503c5de4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97. ImGui">
+      <UniqueIdentifier>{7042c3d0-a484-4fa8-bb6b-498fca6fd8f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97. ImGui\Manager">
+      <UniqueIdentifier>{2861ef4a-6883-4c10-98d2-936de0ade437}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Levels\03. MaptEdit">
+      <UniqueIdentifier>{ed77eb0c-c3d6-41fd-9186-36835f1fd3f7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Creature">
+      <UniqueIdentifier>{1d105a2f-6305-4519-9feb-adc317268ee1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Camera">
+      <UniqueIdentifier>{272efcb5-8632-4875-9286-a178d9c13527}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Terrain">
+      <UniqueIdentifier>{e12531c4-8f6f-481e-b137-9590d21c7a39}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Levels\00. Loading\Loader\Loader_Personal">
+      <UniqueIdentifier>{cf73b10e-2b03-4359-b9a5-2b58dc14e518}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Tile">
+      <UniqueIdentifier>{d7b87033-8afc-4f15-8cf9-f09c50c822ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Levels\04. ObjectEdit">
+      <UniqueIdentifier>{6b184c2d-b553-490b-a37a-33caf055414d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="96. System">
+      <UniqueIdentifier>{8ed38eee-41ad-4fcd-aab3-5c8ac9e75a7c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Creature\Modular">
+      <UniqueIdentifier>{ae7195bc-3933-47a5-b385-8d25adb6f4df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Creature\Modular\Mario">
+      <UniqueIdentifier>{4c2bd613-8aa9-467e-a337-60731705a557}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Tile\Tile_Loader">
+      <UniqueIdentifier>{3af4e791-0fdf-44cd-8af0-57909510d0c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\UI">
+      <UniqueIdentifier>{83e6d6eb-5063-4370-b891-ee91d8d2b803}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\UI\PlayerUI">
+      <UniqueIdentifier>{27ac2a16-36af-4876-adb0-4e4f448aaafc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="96. System\00. MapTool">
+      <UniqueIdentifier>{5fea9192-8bd8-486d-a73a-ec08ec7464f7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="96. System\00. MapTool\Map_SaveLoad">
+      <UniqueIdentifier>{329b0784-bc4f-4c59-a942-95be5cab8c0a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Creature\Modular\Animation">
+      <UniqueIdentifier>{c330ce0f-3a0b-4e02-9726-a7fdf0085659}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Levels\05. Main">
+      <UniqueIdentifier>{f206ba31-9fea-49fd-9941-b0241830de51}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Platform">
+      <UniqueIdentifier>{2359d66c-ded7-40fa-bc00-068e02685d0a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Item">
+      <UniqueIdentifier>{4e116b6f-b809-4ee8-82a5-f2347e059d90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\StaticObject">
+      <UniqueIdentifier>{004d962f-08a7-43a7-a078-b48fbf76fce2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\StaticObject\Brick">
+      <UniqueIdentifier>{0b7870ec-407a-45f0-891a-5247ca404995}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\StaticObject\Cube">
+      <UniqueIdentifier>{8ae12150-a1fd-46bc-bf35-2e894fabf673}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Trigger">
+      <UniqueIdentifier>{57368e93-7427-452f-bc27-576726aa6b09}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Levels\04. Monster">
+      <UniqueIdentifier>{48a46233-297d-4b40-a1a1-236c78430889}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Trigger\Door">
+      <UniqueIdentifier>{6ba44387-168a-4453-96ba-645c6c1a5493}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\StaticObject\Cube\Base">
+      <UniqueIdentifier>{5b2c7529-4c1b-4762-b266-e701d4e535a2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Trigger\Elevator">
+      <UniqueIdentifier>{b256e5b9-e6f8-4462-9f71-fc0e92f088d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\StaticObject\Background_Parallax">
+      <UniqueIdentifier>{c20fc8c5-d2ba-42d8-9d4b-d59ad0dde823}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Creature\Modular\Monster">
+      <UniqueIdentifier>{4e67be98-e366-4839-a0ed-070342a67814}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Creature\Modular\Monster\Cleft">
+      <UniqueIdentifier>{3397f333-5820-4fa9-81fe-b6c37fc27b7d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Creature\Modular\Monster\Goomba">
+      <UniqueIdentifier>{585e8d02-7573-4dac-97be-713ac37746f7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Creature\Modular\Monster\Koopa">
+      <UniqueIdentifier>{87a72111-bbea-4d34-b78d-ec4432520f7c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Creature\Modular\Monster\Koopa\KoopaShell">
+      <UniqueIdentifier>{134dc194-af47-4261-8f92-1ea4fba47c53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\StaticObject\Sky">
+      <UniqueIdentifier>{6febbaa8-2c6c-4ee8-82d6-6f191ae418f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\StaticObject\Background_Parallax">
+      <UniqueIdentifier>{c20fc8c5-d2ba-42d8-9d4b-d59ad0dde823}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Effect">
+      <UniqueIdentifier>{614936aa-5a27-4478-842d-c480ffc93c59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\StaticObject\Effect">
+      <UniqueIdentifier>{abef0395-0846-46cc-9e40-445565c6ae31}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="96. System\01. Manager">
+      <UniqueIdentifier>{1ae3e99f-4183-4cce-9396-a5a332848db2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Creature\Boss">
+      <UniqueIdentifier>{5aceb86a-9d5b-414c-b122-2ef9a2d1e921}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Creature\Modular\Boss">
+      <UniqueIdentifier>{01b53110-630d-46b4-8e89-b9d3f6632808}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97.Shader">
+      <UniqueIdentifier>{fb954fa4-a692-4a0e-afe5-188e79ed548c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="96. System\02. Util">
+      <UniqueIdentifier>{d13446a6-dfcd-412c-aa46-d2a5546a6195}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97.Shader\Effect">
+      <UniqueIdentifier>{c3c065cb-fa13-49af-ad0a-ea1eb588ce5a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97.Shader\Title">
+      <UniqueIdentifier>{ba433ed6-d3e2-4786-b2df-c137af72d4b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Effect\Block">
+      <UniqueIdentifier>{5ec4dcb0-ecac-4e2d-aa9a-56df01efd17b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Effect\Point">
+      <UniqueIdentifier>{30a7a67e-0df0-4834-b2d6-b1df35d28d82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Effect\Damage">
+      <UniqueIdentifier>{07d5d29e-58e8-4718-9eef-ab3dfb7b66ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameObject\Effect\ETC">
+      <UniqueIdentifier>{ada0d1ae-c4be-4713-9a7f-0e2fe333f0f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Levels\06. Main2">
+      <UniqueIdentifier>{95085818-ee26-4feb-89d5-bb6ef1fc43bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Levels\07. Main3">
+      <UniqueIdentifier>{79e42583-fdc0-4bdb-8b69-1706bd9311a2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Client.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Client_Defines.h">
+      <Filter>98. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\MainApp.h">
+      <Filter>00. MainApp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Loader.h">
+      <Filter>01. Levels\00. Loading\Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Logo.h">
+      <Filter>01. Levels\01. Logo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\BackGround.h">
+      <Filter>02. GameObject\BackGround</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_GamePlay.h">
+      <Filter>01. Levels\02. GamePlay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\imconfig.h">
+      <Filter>97. ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\imgui.h">
+      <Filter>97. ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\imgui_impl_dx9.h">
+      <Filter>97. ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\imgui_impl_win32.h">
+      <Filter>97. ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\imgui_internal.h">
+      <Filter>97. ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\imstb_rectpack.h">
+      <Filter>97. ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\imstb_textedit.h">
+      <Filter>97. ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\imstb_truetype.h">
+      <Filter>97. ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Imgui_Manager.h">
+      <Filter>97. ImGui\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_MapEdit.h">
+      <Filter>01. Levels\03. MaptEdit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Mario.h">
+      <Filter>02. GameObject\Creature\Modular\Mario</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Camera.h">
+      <Filter>02. GameObject\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Terrain.h">
+      <Filter>02. GameObject\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Cleft.h">
+      <Filter>02. GameObject\Creature\Modular\Monster\Cleft</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Monster.h">
+      <Filter>01. Levels\04. Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Static_Tile.h">
+      <Filter>02. GameObject\Tile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_ObjectEdit.h">
+      <Filter>01. Levels\04. ObjectEdit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Client_Struct.h">
+      <Filter>98. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\ImGuiFileDialogConfig.h">
+      <Filter>97. ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\ImGuiFileDialog.h">
+      <Filter>97. ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Loading.h">
+      <Filter>01. Levels\00. Loading</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Loader_GamePlay.h">
+      <Filter>01. Levels\00. Loading\Loader\Loader_Personal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Loader_MapEdit.h">
+      <Filter>01. Levels\00. Loading\Loader\Loader_Personal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Loader_ObjectEdit.h">
+      <Filter>01. Levels\00. Loading\Loader\Loader_Personal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Loader_Monster.h">
+      <Filter>01. Levels\00. Loading\Loader\Loader_Personal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\PlayerHPUI.h">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\PlayerScoreUI.h">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\ModularCreature.h">
+      <Filter>02. GameObject\Creature\Modular</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Module.h">
+      <Filter>02. GameObject\Creature\Modular</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Map_Tool.h">
+      <Filter>96. System\00. MapTool</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Static_Cube.h">
+      <Filter>02. GameObject\StaticObject\Cube</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Animation.h">
+      <Filter>02. GameObject\Creature\Modular\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Tile_Loader.h">
+      <Filter>96. System\00. MapTool</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Animator2D.h">
+      <Filter>02. GameObject\Creature\Modular\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\PlayerHpFont.h">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\PlayerScoreFont.h">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\PlayerCoinUI.h">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\PlayerCoinFont.h">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Main.h">
+      <Filter>01. Levels\05. Main</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Loader_Main.h">
+      <Filter>01. Levels\00. Loading\Loader\Loader_Personal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\JumpPlatform.h">
+      <Filter>02. GameObject\Platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Mushroom.h">
+      <Filter>02. GameObject\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\NormalBlock.h">
+      <Filter>02. GameObject\StaticObject\Brick</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\QuestionBlock.h">
+      <Filter>02. GameObject\StaticObject\Brick</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Door.h">
+      <Filter>02. GameObject\Trigger\Door</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\BlackDoor.h">
+      <Filter>02. GameObject\Trigger\Door</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\LeftDoor.h">
+      <Filter>02. GameObject\Trigger\Door</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\RightDoor.h">
+      <Filter>02. GameObject\Trigger\Door</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\PlayerUIGroup.h">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\ClientPch.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Imgui_Define.h">
+      <Filter>98. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\KoopaShell.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Monster.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Elevator.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\ElevatorGroup.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\ElevatorSpot.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Dest_Cube.h">
+      <Filter>02. GameObject\StaticObject\Cube</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Collider_Cube.h">
+      <Filter>02. GameObject\StaticObject\Cube</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\BaseCube.h">
+      <Filter>02. GameObject\StaticObject\Cube\Base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Coin.h">
+      <Filter>02. GameObject\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Goomba.h">
+      <Filter>02. GameObject\Creature\Modular\Monster\Goomba</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Koopa.h">
+      <Filter>02. GameObject\Creature\Modular\Monster\Koopa</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\KoopaShell.h">
+      <Filter>02. GameObject\Creature\Modular\Monster\Koopa\KoopaShell</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Monster.h">
+      <Filter>02. GameObject\Creature\Modular\Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\CameraParent.h">
+      <Filter>02. GameObject\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\ElevatorSpot.h">
+      <Filter>02. GameObject\Trigger\Elevator</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\ElevatorGroup.h">
+      <Filter>02. GameObject\Trigger\Elevator</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Elevator.h">
+      <Filter>02. GameObject\Trigger\Elevator</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\MonsterSpawner.h">
+      <Filter>02. GameObject\Creature\Modular\Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Sky.h">
+      <Filter>02. GameObject\StaticObject\Sky</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Background_Parallax.h">
+      <Filter>02. GameObject\StaticObject\Background_Parallax</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\BrokenBlock.h">
+      <Filter>02. GameObject\StaticObject\Brick</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\ClientInstance.h">
+      <Filter>96. System\01. Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\OChunk.h">
+      <Filter>02. GameObject\Creature\Boss</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Loader_Main2.h">
+      <Filter>01. Levels\00. Loading\Loader\Loader_Personal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\EventBusType.h">
+      <Filter>96. System\02. Util</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\ClientData.h">
+      <Filter>96. System</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Shader_Point.h">
+      <Filter>97.Shader\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\TitleShader.h">
+      <Filter>97.Shader\Title</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Title_StartUI.h">
+      <Filter>97.Shader\Title</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Skill_Bar_Ui.h">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Skill_Ui.h">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\BlockBrokenEffect.h">
+      <Filter>02. GameObject\Effect\Block</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Effect_Point.h">
+      <Filter>02. GameObject\Effect\Point</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Effect_Damage_Monster.h">
+      <Filter>02. GameObject\Effect\Damage</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Effect_Damage_Player.h">
+      <Filter>02. GameObject\Effect\Damage</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Effect_Star.h">
+      <Filter>02. GameObject\Effect\ETC</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Effect_Monster_Dead.h">
+      <Filter>02. GameObject\Effect\ETC</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Effect_flushing.h">
+      <Filter>02. GameObject\Effect\ETC</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\FadeInOutUI.h">
+      <Filter>02. GameObject\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Main2.h">
+      <Filter>01. Levels\06. Main2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Main3.h">
+      <Filter>01. Levels\07. Main3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Skill_Group.h">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Shader_Wave.h">
+      <Filter>97.Shader\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Loader_Main3.h">
+      <Filter>01. Levels\00. Loading\Loader\Loader_Personal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\LogoUi.h">
+      <Filter>02. GameObject\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\LogoUi_Group.h">
+      <Filter>02. GameObject\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\EndUi.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\EngUi_Group.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Client.ico">
+      <Filter>99. Default</Filter>
+    </Image>
+    <Image Include="small.ico">
+      <Filter>99. Default</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Client.rc">
+      <Filter>99. Default</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Client.cpp">
+      <Filter>99. Default</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\MainApp.cpp">
+      <Filter>00. MainApp</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Loading.cpp">
+      <Filter>01. Levels\00. Loading</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Loader.cpp">
+      <Filter>01. Levels\00. Loading\Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Logo.cpp">
+      <Filter>01. Levels\01. Logo</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\BackGround.cpp">
+      <Filter>02. GameObject\BackGround</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_GamePlay.cpp">
+      <Filter>01. Levels\02. GamePlay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Imgui_Manager.cpp">
+      <Filter>97. ImGui\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_MapEdit.cpp">
+      <Filter>01. Levels\03. MaptEdit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Mario.cpp">
+      <Filter>02. GameObject\Creature\Modular\Mario</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Camera.cpp">
+      <Filter>02. GameObject\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Terrain.cpp">
+      <Filter>02. GameObject\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Cleft.cpp">
+      <Filter>02. GameObject\Creature\Modular\Monster\Cleft</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Monster.cpp">
+      <Filter>01. Levels\04. Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Static_Tile.cpp">
+      <Filter>02. GameObject\Tile</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_ObjectEdit.cpp">
+      <Filter>01. Levels\04. ObjectEdit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\ImGuiFileDialog.cpp">
+      <Filter>97. ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Loader_GamePlay.cpp">
+      <Filter>01. Levels\00. Loading\Loader\Loader_Personal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Loader_MapEdit.cpp">
+      <Filter>01. Levels\00. Loading\Loader\Loader_Personal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Loader_ObjectEdit.cpp">
+      <Filter>01. Levels\00. Loading\Loader\Loader_Personal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Loader_Monster.cpp">
+      <Filter>01. Levels\00. Loading\Loader\Loader_Personal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\PlayerHPUI.cpp">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\PlayerScoreUI.cpp">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\ModularCreature.cpp">
+      <Filter>02. GameObject\Creature\Modular</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Module.cpp">
+      <Filter>02. GameObject\Creature\Modular</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Tile_Loader.cpp">
+      <Filter>96. System\00. MapTool</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Map_Tool.cpp">
+      <Filter>96. System\00. MapTool</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Static_Cube.cpp">
+      <Filter>02. GameObject\StaticObject\Cube</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Animation.cpp">
+      <Filter>02. GameObject\Creature\Modular\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Animator2D.cpp">
+      <Filter>02. GameObject\Creature\Modular\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\PlayerHpFont.cpp">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\PlayerScoreFont.cpp">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\PlayerCoinUI.cpp">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\PlayerCoinFont.cpp">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Main.cpp">
+      <Filter>01. Levels\05. Main</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Loader_Main.cpp">
+      <Filter>01. Levels\00. Loading\Loader\Loader_Personal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\JumpPlatform.cpp">
+      <Filter>02. GameObject\Platform</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Mushroom.cpp">
+      <Filter>02. GameObject\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\NormalBlock.cpp">
+      <Filter>02. GameObject\StaticObject\Brick</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\QuestionBlock.cpp">
+      <Filter>02. GameObject\StaticObject\Brick</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Door.cpp">
+      <Filter>02. GameObject\Trigger\Door</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\BlackDoor.cpp">
+      <Filter>02. GameObject\Trigger\Door</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\LeftDoor.cpp">
+      <Filter>02. GameObject\Trigger\Door</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\RightDoor.cpp">
+      <Filter>02. GameObject\Trigger\Door</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\PlayerUIGroup.cpp">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\ClientPch.cpp">
+      <Filter>99. Default</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Dest_Cube.cpp">
+      <Filter>02. GameObject\StaticObject\Cube</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Collider_Cube.cpp">
+      <Filter>02. GameObject\StaticObject\Cube</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\BaseCube.cpp">
+      <Filter>02. GameObject\StaticObject\Cube\Base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Coin.cpp">
+      <Filter>02. GameObject\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Goomba.cpp">
+      <Filter>02. GameObject\Creature\Modular\Monster\Goomba</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Koopa.cpp">
+      <Filter>02. GameObject\Creature\Modular\Monster\Koopa</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\KoopaShell.cpp">
+      <Filter>02. GameObject\Creature\Modular\Monster\Koopa\KoopaShell</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Monster.cpp">
+      <Filter>02. GameObject\Creature\Modular\Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\CameraParent.cpp">
+      <Filter>02. GameObject\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\ElevatorSpot.cpp">
+      <Filter>02. GameObject\Trigger\Elevator</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\ElevatorGroup.cpp">
+      <Filter>02. GameObject\Trigger\Elevator</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Elevator.cpp">
+      <Filter>02. GameObject\Trigger\Elevator</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\MonsterSpawner.cpp">
+      <Filter>02. GameObject\Creature\Modular\Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Sky.cpp">
+      <Filter>02. GameObject\StaticObject\Sky</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Background_Parallax.cpp">
+      <Filter>02. GameObject\StaticObject\Background_Parallax</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\BrokenBlock.cpp">
+      <Filter>02. GameObject\StaticObject\Brick</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\ClientInstance.cpp">
+      <Filter>96. System\01. Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\OChunk.cpp">
+      <Filter>02. GameObject\Creature\Boss</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Loader_Main2.cpp">
+      <Filter>01. Levels\00. Loading\Loader\Loader_Personal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Shader_Point.cpp">
+      <Filter>97.Shader\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\TitleShader.cpp">
+      <Filter>97.Shader\Title</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Title_StartUI.cpp">
+      <Filter>97.Shader\Title</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Skill_Ui.cpp">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Skill_Bar_Ui.cpp">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\BlockBrokenEffect.cpp">
+      <Filter>02. GameObject\Effect\Block</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Effect_Point.cpp">
+      <Filter>02. GameObject\Effect\Point</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Effect_Damage_Monster.cpp">
+      <Filter>02. GameObject\Effect\Damage</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Effect_Damage_Player.cpp">
+      <Filter>02. GameObject\Effect\Damage</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Effect_Monster_Dead.cpp">
+      <Filter>02. GameObject\Effect\ETC</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Effect_Star.cpp">
+      <Filter>02. GameObject\Effect\ETC</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Effect_flushing.cpp">
+      <Filter>02. GameObject\Effect\ETC</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\FadeInOutUI.cpp">
+      <Filter>02. GameObject\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Main2.cpp">
+      <Filter>01. Levels\06. Main2</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Main3.cpp">
+      <Filter>01. Levels\07. Main3</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Skill_Group.cpp">
+      <Filter>02. GameObject\UI\PlayerUI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Shader_Wave.cpp">
+      <Filter>97.Shader\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Loader_Main3.cpp">
+      <Filter>01. Levels\00. Loading\Loader\Loader_Personal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\LogoUi.cpp">
+      <Filter>02. GameObject\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\LogoUi_Group.cpp">
+      <Filter>02. GameObject\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\EndUi.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\EngUi_Group.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\Private\ClientData.cpp">
+      <Filter>96. System</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="..\Resources\Shader\PointShader.hlsl">
+      <Filter>97.Shader\Effect</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="..\Resources\Shader\Title.hlsl">
+      <Filter>97.Shader\Title</Filter>
+    </FxCompile>
+  </ItemGroup>
+</Project>
